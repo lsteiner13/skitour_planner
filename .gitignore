@@ -29,7 +29,7 @@ slprj/
 # --- Projektdaten ---
 # Rohdaten (Laserscan-Blätter sind groß) und persönliche GPS-Spuren
 data/raw/
-*.gpx
+# *.gpx
 *.tif
 *.tiff
 *.xyz
