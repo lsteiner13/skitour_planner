@@ -1,0 +1,20 @@
+# Zeilenenden automatisch vereinheitlichen (Windows/macOS/Linux)
+* text=auto
+
+# Textdateien
+*.m   text diff=matlab
+*.md  text
+*.txt text
+*.gitignore text
+*.gitattributes text
+
+# Binärdateien: kein zeilenweiser Vergleich oder Merge
+*.mat binary
+*.fig binary
+*.slx binary
+*.mlx binary
+*.mlapp binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary

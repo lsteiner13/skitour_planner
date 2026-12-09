@@ -1,0 +1,50 @@
+# --- MATLAB ---
+# Autosave- und Backup-Dateien
+*.asv
+*.m~
+*.autosave
+*.mlx~
+
+# Kompilierte MEX-Dateien
+*.mex*
+*.mexa64
+*.mexw64
+*.mexmaci64
+*.mexmaca64
+
+# Codegenerierung / Simulink-Cache
+codegen/
+slprj/
+*.slxc
+*.slx.autosave
+*.sldd.autosave
+
+# MATLAB Drive / Live-Editor-Cache
+.MATLABDriveTag
+
+# Paketierte Toolboxen und Apps
+*.mlappinstall
+*.mltbx
+
+# --- Projektdaten ---
+# Rohdaten (Laserscan-Blätter sind groß) und persönliche GPS-Spuren
+data/raw/
+*.gpx
+*.tif
+*.tiff
+*.xyz
+*.asc
+
+# Erzeugte Zwischendaten (per main.m reproduzierbar)
+data/processed/
+# Falls die Gruppe den Ausschnitt mitliefern will, die Zeile oben entfernen
+# und stattdessen z. B. data/processed/gelaende.mat gezielt einchecken.
+
+# Erzeugte Ergebnisse (optional: Abbildungen für den Bericht doch einchecken)
+results/
+
+# --- Betriebssystem / Editoren ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
