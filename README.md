@@ -8,7 +8,7 @@ MATLAB-Gruppenprojekt: Aus einem Geländemodell (tiris, Land Tirol) wird eine Ha
 
 | Name | Federführung |
 |------|--------------|
-| _Name 1_ | AP 1 – Gelände per Faltung |
+| Fabian Wirnsberger | AP 1 – Gelände per Faltung |
 | _Name 2_ | AP 2 – Gehzeitmodell |
 | _Name 3_ | AP 3 – Optimale Route |
 | _Name 4_ | AP 4 – Unsicherheit |
